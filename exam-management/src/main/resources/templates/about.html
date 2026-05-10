@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body class="bg-light">
+
+<nav th:replace="~{fragments/layout :: navbar}"></nav>
+
+<main class="container my-5">
+    <section class="p-4 p-md-5 bg-white border rounded-4 shadow-sm app-hero">
+        <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="rounded-3 bg-primary text-white d-inline-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                <i class="bi bi-info-circle-fill" style="font-size: 1.4rem;"></i>
+            </div>
+            <div>
+                <h1 class="h3 mb-0">About Us</h1>
+                <div class="text-muted">Online Exam Management System</div>
+            </div>
+        </div>
+
+        <p class="text-muted mb-4">
+            This project provides a simple and modern interface for managing exams and student information.
+            Students can register and login, while admins can manage exams and question banks.
+        </p>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card hover-lift h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="mb-2"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>Fast</h5>
+                        <p class="text-muted mb-0">Streamlined pages for quick registration, login, and exam browsing.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card hover-lift h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="mb-2"><i class="bi bi-shield-check text-success me-2"></i>Reliable</h5>
+                        <p class="text-muted mb-0">Built with Spring Boot + JPA and MySQL for persistent storage.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card hover-lift h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="mb-2"><i class="bi bi-brush-fill text-primary me-2"></i>Modern UI</h5>
+                        <p class="text-muted mb-0">Bootstrap-based UI with a creative modern theme.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <a th:href="@{/}" class="btn btn-primary">
+                <i class="bi bi-house-door me-1"></i>Back to Home
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer th:replace="~{fragments/layout :: footer}"></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

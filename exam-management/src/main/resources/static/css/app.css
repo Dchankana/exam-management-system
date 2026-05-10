@@ -1,0 +1,153 @@
+/*
+  Global modern theme for Exam Management System
+  - Works on top of Bootstrap 5
+  - No JavaScript required
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+	--app-font: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+	--app-card-border: rgba(15, 23, 42, 0.08);
+
+	--app-primary: #2563eb;
+	--app-primary-2: #7c3aed;
+	--app-success: #16a34a;
+
+	--app-radius: 1rem;
+}
+
+html, body {
+	height: 100%;
+}
+
+/*
+  Sticky footer layout:
+  - body is a full-height flex column
+  - footer has margin-top:auto
+*/
+body {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+
+	font-family: var(--app-font, system-ui), system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+	/* Creative gradient background */
+	background:
+		radial-gradient(1200px 600px at 10% 10%, rgba(37, 99, 235, 0.15), transparent 55%),
+		radial-gradient(900px 520px at 90% 20%, rgba(124, 58, 237, 0.14), transparent 50%),
+		radial-gradient(800px 520px at 60% 100%, rgba(34, 197, 94, 0.10), transparent 55%),
+		linear-gradient(180deg, #f8fafc 0%, #f1f5f9 55%, #eef2ff 100%);
+	color: #0f172a;
+}
+
+footer {
+	margin-top: auto !important;
+}
+
+/* Containers feel a bit more spacious */
+.container {
+	max-width: 1140px;
+}
+
+/* Navbar modern look */
+.navbar {
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+}
+
+.navbar.bg-primary {
+	background: linear-gradient(90deg, var(--app-primary), var(--app-primary-2)) !important;
+}
+
+.navbar .navbar-brand {
+	letter-spacing: 0.2px;
+}
+
+.navbar .nav-link {
+	opacity: 0.95;
+}
+
+.navbar .nav-link:hover {
+	opacity: 1;
+}
+
+/* Cards: soft + modern */
+.card {
+	border-radius: var(--app-radius);
+	border: 1px solid var(--app-card-border) !important;
+}
+
+.card.shadow-sm {
+	box-shadow: 0 10px 30px rgba(2, 6, 23, 0.08) !important;
+}
+
+.card.hover-lift {
+	transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.card.hover-lift:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 16px 44px rgba(2, 6, 23, 0.12) !important;
+}
+
+/* Buttons: rounder and slightly elevated */
+.btn {
+	border-radius: 0.9rem;
+}
+
+.btn.btn-lg {
+	border-radius: 1.1rem;
+}
+
+.btn-primary {
+	background: linear-gradient(90deg, var(--app-primary), #1d4ed8);
+	border: none;
+}
+
+.btn-primary:hover {
+	filter: brightness(0.97);
+}
+
+.btn-success {
+	background: linear-gradient(90deg, var(--app-success), #22c55e);
+	border: none;
+}
+
+.btn-dark {
+	background: linear-gradient(90deg, #0f172a, #111827);
+	border: none;
+}
+
+/* Tables */
+.table {
+	border-color: rgba(15, 23, 42, 0.08);
+}
+
+.table thead th {
+	font-weight: 600;
+}
+
+/* Alerts */
+.alert {
+	border-radius: 1rem;
+}
+
+/* Footer */
+footer[th\:fragment="footer"],
+footer.bg-dark {
+	background: linear-gradient(90deg, #0f172a, #111827) !important;
+}
+
+/* Utility: hero section background */
+.app-hero {
+	background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(124, 58, 237, 0.07)) !important;
+}
+
+/* Small polish for badges */
+.badge {
+	border-radius: 999px;
+}
+
